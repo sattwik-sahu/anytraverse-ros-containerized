@@ -1,0 +1,604 @@
+{
+  "configById": {
+    "Teleop!2vrk3xg": {
+      "topic": "/go2/cmd_vel",
+      "publishRate": 10,
+      "autoSendStopOnRelease": true,
+      "upButton": {
+        "field": "linear-x",
+        "value": 0.7
+      },
+      "downButton": {
+        "field": "linear-x",
+        "value": -0.7
+      },
+      "leftButton": {
+        "field": "angular-z",
+        "value": 0.4
+      },
+      "rightButton": {
+        "field": "angular-z",
+        "value": -0.4
+      },
+      "stopButton": {
+        "field": "linear-x",
+        "value": 0
+      }
+    },
+    "Plot!44rbpbi": {
+      "paths": [
+        {
+          "timestampMethod": "receiveTime",
+          "value": "/cmd_vel.linear.x",
+          "enabled": true,
+          "color": "#4e98e2",
+          "id": "92ac0f41-cccd-4dcb-8c0f-0bcbd759bf7e",
+          "label": "Throttle"
+        },
+        {
+          "timestampMethod": "receiveTime",
+          "value": "/cmd_vel.angular.z",
+          "enabled": true,
+          "color": "#f5774d",
+          "id": "2059dc3f-c906-4de6-bc95-48f06e337eb7",
+          "label": "Steering"
+        }
+      ],
+      "foxglovePanelTitle": "Navigation Velocity"
+    },
+    "Plot!skrtfs": {
+      "paths": [
+        {
+          "timestampMethod": "receiveTime",
+          "value": "/go2/cmd_vel.linear.x",
+          "enabled": true,
+          "color": "#4e98e2",
+          "id": "92ac0f41-cccd-4dcb-8c0f-0bcbd759bf7e",
+          "label": "Throttle"
+        },
+        {
+          "timestampMethod": "receiveTime",
+          "value": "/go2/cmd_vel.angular.z",
+          "enabled": true,
+          "color": "#f5774d",
+          "id": "2059dc3f-c906-4de6-bc95-48f06e337eb7",
+          "label": "Steering"
+        }
+      ],
+      "foxglovePanelTitle": "Gated Velocity"
+    },
+    "Image!1454hvw": {
+      "cameraState": {
+        "distance": 20,
+        "perspective": true,
+        "phi": 60,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "targetOffset": [
+          0,
+          0,
+          0
+        ],
+        "targetOrientation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "thetaOffset": 45,
+        "fovy": 45,
+        "near": 0.5,
+        "far": 5000
+      },
+      "followMode": "follow-pose",
+      "scene": {},
+      "transforms": {
+        "frame:map": {
+          "visible": false
+        }
+      },
+      "topics": {
+        "/anytraverse/obstacle_points": {
+          "visible": false,
+          "colorField": "z",
+          "colorMode": "colormap",
+          "colorMap": "turbo",
+          "stixelsEnabled": false,
+          "pointSize": 1.75,
+          "explicitAlpha": 0.5
+        },
+        "/local_plan": {
+          "visible": false
+        },
+        "/polygon_stop": {
+          "visible": false
+        },
+        "/local_costmap/published_footprint": {
+          "visible": false
+        },
+        "/global_costmap/published_footprint": {
+          "visible": false
+        },
+        "/plan": {
+          "visible": true,
+          "lineWidth": 0.0256,
+          "gradient": [
+            "#976bffff",
+            "rgba(124, 107, 255, 0.5)"
+          ]
+        },
+        "/global_costmap/costmap": {
+          "visible": true
+        }
+      },
+      "layers": {},
+      "publish": {
+        "type": "point",
+        "poseTopic": "/move_base_simple/goal",
+        "pointTopic": "/clicked_point",
+        "poseEstimateTopic": "/initialpose",
+        "poseEstimateXDeviation": 0.5,
+        "poseEstimateYDeviation": 0.5,
+        "poseEstimateThetaDeviation": 0.26179939
+      },
+      "imageMode": {
+        "imageTopic": "/go2/follow_cam/image_raw/compressed",
+        "rotation": 0
+      },
+      "synchronize": false,
+      "foxglovePanelTitle": "Follow camera"
+    },
+    "Image!4ji5y4v": {
+      "cameraState": {
+        "distance": 20,
+        "perspective": true,
+        "phi": 60,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "targetOffset": [
+          0,
+          0,
+          0
+        ],
+        "targetOrientation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "thetaOffset": 45,
+        "fovy": 45,
+        "near": 0.5,
+        "far": 5000
+      },
+      "followMode": "follow-pose",
+      "scene": {},
+      "transforms": {},
+      "topics": {
+        "/camera/points": {
+          "visible": false,
+          "stixelsEnabled": false
+        }
+      },
+      "layers": {},
+      "publish": {
+        "type": "point",
+        "poseTopic": "/move_base_simple/goal",
+        "pointTopic": "/clicked_point",
+        "poseEstimateTopic": "/initialpose",
+        "poseEstimateXDeviation": 0.5,
+        "poseEstimateYDeviation": 0.5,
+        "poseEstimateThetaDeviation": 0.26179939
+      },
+      "imageMode": {
+        "imageTopic": "/go2/camera/image_raw/compressed",
+        "rotation": 0,
+        "rectifyImage": false,
+        "synchronize": false,
+        "overlayTopics": [
+          {
+            "id": "5cbeee97-4ed2-442f-a9a6-b0cb01c878db",
+            "topic": "/trav_map",
+            "visible": true,
+            "order": 0,
+            "opacity": 0.35,
+            "blendMode": "alpha",
+            "pixelAlphaMode": "none"
+          }
+        ],
+        "calibrationTopic": "/go2/camera/camera_info"
+      },
+      "synchronize": false,
+      "foxglovePanelTitle": "Onboard camera + traversability"
+    },
+    "3D!18i6zy7": {
+      "layers": {
+        "845139cb-26bc-40b3-8161-8ab60af4baf5": {
+          "visible": true,
+          "frameLocked": true,
+          "label": "Grid",
+          "instanceId": "845139cb-26bc-40b3-8161-8ab60af4baf5",
+          "layerId": "foxglove.Grid",
+          "size": 10,
+          "divisions": 10,
+          "lineWidth": 1,
+          "color": "#248eff",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "order": 1
+        }
+      },
+      "cameraState": {
+        "distance": 8.362406704321845,
+        "perspective": true,
+        "phi": 38.56283197517262,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "targetOffset": [
+          -0.6579869323615659,
+          -0.436490841032255,
+          -4.645790146367437e-17
+        ],
+        "targetOrientation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "thetaOffset": 103.16955061983722,
+        "fovy": 45,
+        "near": 0.5,
+        "far": 5000
+      },
+      "followMode": "follow-heading",
+      "followTf": "base_link",
+      "scene": {},
+      "transforms": {
+        "frame:map": {
+          "visible": true
+        },
+        "frame:odom": {
+          "visible": false
+        }
+      },
+      "topics": {
+        "/go2/robot_description": {
+          "visible": true
+        },
+        "/go2/lidar/points": {
+          "visible": true,
+          "colorField": "z",
+          "colorMode": "colormap",
+          "colorMap": "turbo",
+          "pointSize": 2
+        },
+        "/global_costmap/costmap": {
+          "visible": true,
+          "colorMode": "costmap",
+          "alpha": 0.6
+        },
+        "/local_costmap/costmap": {
+          "visible": false,
+          "colorMode": "costmap"
+        },
+        "/local_costmap/published_footprint": {
+          "visible": true
+        },
+        "/plan": {
+          "visible": true
+        }
+      },
+      "publish": {
+        "type": "pose",
+        "poseTopic": "/goal_pose",
+        "pointTopic": "/clicked_point",
+        "poseEstimateTopic": "/initialpose",
+        "poseEstimateXDeviation": 0.5,
+        "poseEstimateYDeviation": 0.5,
+        "poseEstimateThetaDeviation": 0.26179939
+      },
+      "imageMode": {},
+      "synchronize": false,
+      "foxglovePanelTitle": "3D Navigation",
+      "fixedFrame": "base_link"
+    },
+    "Table!1ojlcjw": {
+      "topicPath": "/state.trav_prefs"
+    },
+    "Indicator!17h2mkk": {
+      "path": "/state.status.hoc_req",
+      "style": "background",
+      "fontSize": 18,
+      "fallbackColor": "#70ef5b",
+      "fallbackLabel": "OK",
+      "rules": [
+        {
+          "operator": "=",
+          "rawValue": "true",
+          "color": "#e3554b",
+          "label": "HOC Required"
+        }
+      ]
+    },
+    "Image!4foeax9": {
+      "cameraState": {
+        "distance": 20,
+        "perspective": true,
+        "phi": 60,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "targetOffset": [
+          0,
+          0,
+          0
+        ],
+        "targetOrientation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "thetaOffset": 45,
+        "fovy": 45,
+        "near": 0.5,
+        "far": 5000
+      },
+      "followMode": "follow-pose",
+      "scene": {},
+      "transforms": {},
+      "topics": {
+        "/anytraverse/obstacle_points": {
+          "visible": false,
+          "stixelsEnabled": false,
+          "colorField": "z",
+          "colorMode": "colormap",
+          "colorMap": "turbo"
+        },
+        "/plan": {
+          "visible": false
+        }
+      },
+      "layers": {},
+      "publish": {
+        "type": "point",
+        "poseTopic": "/move_base_simple/goal",
+        "pointTopic": "/clicked_point",
+        "poseEstimateTopic": "/initialpose",
+        "poseEstimateXDeviation": 0.5,
+        "poseEstimateYDeviation": 0.5,
+        "poseEstimateThetaDeviation": 0.26179939
+      },
+      "imageMode": {
+        "imageTopic": "/trav_map",
+        "gradient": [
+          "#bc00ffff",
+          "#ffeb00ff"
+        ]
+      },
+      "synchronize": false,
+      "foxglovePanelTitle": "Traversability Map"
+    },
+    "Image!p91qi1": {
+      "cameraState": {
+        "distance": 20,
+        "perspective": true,
+        "phi": 60,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "targetOffset": [
+          0,
+          0,
+          0
+        ],
+        "targetOrientation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "thetaOffset": 45,
+        "fovy": 45,
+        "near": 0.5,
+        "far": 5000
+      },
+      "followMode": "follow-pose",
+      "scene": {},
+      "transforms": {},
+      "topics": {
+        "/anytraverse/obstacle_points": {
+          "visible": false,
+          "stixelsEnabled": false,
+          "colorField": "z",
+          "colorMode": "colormap",
+          "colorMap": "turbo"
+        },
+        "/plan": {
+          "visible": false
+        }
+      },
+      "layers": {},
+      "publish": {
+        "type": "point",
+        "poseTopic": "/move_base_simple/goal",
+        "pointTopic": "/clicked_point",
+        "poseEstimateTopic": "/initialpose",
+        "poseEstimateXDeviation": 0.5,
+        "poseEstimateYDeviation": 0.5,
+        "poseEstimateThetaDeviation": 0.26179939
+      },
+      "imageMode": {
+        "imageTopic": "/unc_map",
+        "gradient": [
+          "#bc00ffff",
+          "#ffeb00ff"
+        ]
+      },
+      "synchronize": false,
+      "foxglovePanelTitle": "Uncertainty map"
+    },
+    "Gauge!33wj50u": {
+      "path": "/state.roi.traversability",
+      "minValue": 0,
+      "maxValue": 1,
+      "colorMap": "red-yellow-green",
+      "colorMode": "colormap",
+      "gradient": [
+        "#0000ff",
+        "#ff00ff"
+      ],
+      "reverse": false,
+      "reverseDirection": false,
+      "style": "dial",
+      "tickInterval": 0.1,
+      "showTicks": true,
+      "foxglovePanelTitle": "ROI Traversability"
+    },
+    "Gauge!2c1qexm": {
+      "path": "/state.roi.uncertainty",
+      "minValue": 0,
+      "maxValue": 1,
+      "colorMap": "red-yellow-green",
+      "colorMode": "colormap",
+      "gradient": [
+        "#0000ff",
+        "#ff00ff"
+      ],
+      "reverse": true,
+      "reverseDirection": false,
+      "style": "dial",
+      "tickInterval": 0.1,
+      "showTicks": true,
+      "foxglovePanelTitle": "ROI Uncertainty"
+    },
+    "StateTransitions!49o61c6": {
+      "paths": [
+        {
+          "value": "/state.status.traversal_state",
+          "timestampMethod": "receiveTime",
+          "customStates": {
+            "type": "discrete",
+            "states": [
+              {
+                "value": "UNKNOWN_SCENE",
+                "color": "#cf0c0c",
+                "label": "unknown_scene"
+              },
+              {
+                "value": "UNKNOWN_OBJECT",
+                "color": "#7817cd",
+                "label": "unknown_object"
+              },
+              {
+                "value": "OK",
+                "color": "#26ed73",
+                "label": "ok"
+              }
+            ]
+          },
+          "id": "ac454204-34aa-4489-9ac0-78c56120cd78",
+          "label": "Traversal state"
+        }
+      ],
+      "isSynced": true,
+      "showLegend": true,
+      "xAxisDisplayMethod": "relative"
+    },
+    "anytraverse.hoc-panel.HOC!hoc": {
+      "foxglovePanelTitle": "Human Operator Call"
+    }
+  },
+  "globalVariables": {},
+  "userNodes": {},
+  "playbackConfig": {
+    "speed": 1
+  },
+  "layout": {
+    "first": {
+      "first": {
+        "first": {
+          "first": {
+            "first": "Teleop!2vrk3xg",
+            "second": "Plot!44rbpbi",
+            "direction": "row",
+            "splitPercentage": 24.6875
+          },
+          "second": "Plot!skrtfs",
+          "direction": "row",
+          "splitPercentage": 56.46387832699619
+        },
+        "second": {
+          "direction": "row",
+          "first": {
+            "first": "Image!1454hvw",
+            "second": "Image!4ji5y4v",
+            "direction": "column",
+            "splitPercentage": 50.1937984496124
+          },
+          "second": "3D!18i6zy7",
+          "splitPercentage": 19.250780437044746
+        },
+        "direction": "column",
+        "splitPercentage": 26.18025751072961
+      },
+      "second": {
+        "first": {
+          "first": "Table!1ojlcjw",
+          "second": "Indicator!17h2mkk",
+          "direction": "column",
+          "splitPercentage": 68.19424046692237
+        },
+        "second": "anytraverse.hoc-panel.HOC!hoc",
+        "direction": "column",
+        "splitPercentage": 44.26470588235295
+      },
+      "direction": "row",
+      "splitPercentage": 82.10197710718002
+    },
+    "second": {
+      "first": "Image!4foeax9",
+      "second": {
+        "first": "Image!p91qi1",
+        "second": {
+          "first": "Gauge!33wj50u",
+          "second": {
+            "first": "Gauge!2c1qexm",
+            "second": "StateTransitions!49o61c6",
+            "direction": "row",
+            "splitPercentage": 32.3152709359606
+          },
+          "direction": "row",
+          "splitPercentage": 23.453996983408747
+        },
+        "direction": "row",
+        "splitPercentage": 18.34975369458128
+      },
+      "direction": "row",
+      "splitPercentage": 15.86888657648283
+    },
+    "direction": "column",
+    "splitPercentage": 75.97826086956522
+  }
+}
