@@ -4,8 +4,8 @@
 	branch = main
 [submodule "src/navigation/semantic_segmentation_layer"]
 	path = src/navigation/semantic_segmentation_layer
-	url = https://github.com/karthiknambiar29/semantic_segmentation_layer.git
-	branch = humble
+	url = https://github.com/sattwik-sahu/semantic_segmentation_layer.git
+	branch = fix/sim-eval
 [submodule "src/sensors/image_pipeline"]
 	path = src/sensors/image_pipeline
 	url = https://github.com/ros-perception/image_pipeline.git
