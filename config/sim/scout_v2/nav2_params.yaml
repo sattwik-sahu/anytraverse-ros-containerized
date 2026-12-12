@@ -44,7 +44,7 @@ controller_server:
       vx_max: 1.5
       vx_min: -0.35
       vy_max: 0.0
-      wz_max: 2.0
+      wz_max: 1.5
       ax_max: 3.0
       ax_min: -3.0
       ay_min: -3.0
@@ -144,7 +144,7 @@ planner_server:
       analytic_expansion_max_length: 3.0
       analytic_expansion_max_cost: 200.0
       analytic_expansion_max_cost_override: false
-      minimum_turning_radius: 0.4
+      minimum_turning_radius: 0.5
       reverse_penalty: 2.0
       change_penalty: 0.0
       non_straight_penalty: 1.2
@@ -214,11 +214,11 @@ velocity_smoother:
     max_velocity:
     - 1.5
     - 0.0
-    - 2.0
+    - 1.5
     min_velocity:
     - -0.35
     - -0.0
-    - -2.0
+    - -1.5
     max_accel:
     - 2.0
     - 0.0
@@ -246,7 +246,7 @@ global_costmap:
       resolution: 0.1
       origin_x: -62.0
       origin_y: -62.0
-      footprint: '[[0.250, 0.213], [0.250, -0.213], [-0.244, -0.213], [-0.244, 0.213]]'
+      footprint: '[[0.465, 0.350], [0.465, -0.350], [-0.465, -0.350], [-0.465, 0.350]]'
       track_unknown_space: false
       transform_tolerance: 0.3
       always_send_full_costmap: true
@@ -260,9 +260,9 @@ global_costmap:
         observation_sources: lidar_camera
         lidar_camera:
           project_pointcloud: true
-          pointcloud_topic: /jackal/lidar/points
+          pointcloud_topic: /scout_v2/lidar/points
           segmentation_topic: /trav_map
-          camera_info_topic: /jackal/camera/camera_info
+          camera_info_topic: /scout_v2/camera/camera_info
           confidence_topic: ''
           labels_topic: ''
           camera_optical_frame: camera_optical_frame
@@ -304,7 +304,7 @@ global_costmap:
       inflation_layer:
         plugin: nav2_costmap_2d::InflationLayer
         enabled: true
-        inflation_radius: 0.41
+        inflation_radius: 0.55
         cost_scaling_factor: 3.0
 local_costmap:
   local_costmap:
@@ -320,7 +320,7 @@ local_costmap:
       resolution: 0.1
       origin_x: -10.0
       origin_y: -10.0
-      footprint: '[[0.250, 0.213], [0.250, -0.213], [-0.244, -0.213], [-0.244, 0.213]]'
+      footprint: '[[0.465, 0.350], [0.465, -0.350], [-0.465, -0.350], [-0.465, 0.350]]'
       track_unknown_space: false
       transform_tolerance: 0.3
       always_send_full_costmap: true
@@ -334,9 +334,9 @@ local_costmap:
         observation_sources: lidar_camera
         lidar_camera:
           project_pointcloud: true
-          pointcloud_topic: /jackal/lidar/points
+          pointcloud_topic: /scout_v2/lidar/points
           segmentation_topic: /trav_map
-          camera_info_topic: /jackal/camera/camera_info
+          camera_info_topic: /scout_v2/camera/camera_info
           confidence_topic: ''
           labels_topic: ''
           camera_optical_frame: camera_optical_frame
@@ -376,7 +376,7 @@ local_costmap:
       inflation_layer:
         plugin: nav2_costmap_2d::InflationLayer
         enabled: true
-        inflation_radius: 0.41
+        inflation_radius: 0.55
         cost_scaling_factor: 3.0
 docking_server:
   ros__parameters:

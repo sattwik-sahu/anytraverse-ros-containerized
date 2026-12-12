@@ -1,7 +1,7 @@
 {
   "configById": {
     "Teleop!2vrk3xg": {
-      "topic": "/jackal/cmd_vel",
+      "topic": "/scout_v2/cmd_vel",
       "publishRate": 10,
       "autoSendStopOnRelease": true,
       "upButton": {
@@ -50,7 +50,7 @@
       "paths": [
         {
           "timestampMethod": "receiveTime",
-          "value": "/jackal/cmd_vel.linear.x",
+          "value": "/scout_v2/cmd_vel.linear.x",
           "enabled": true,
           "color": "#4e98e2",
           "id": "92ac0f41-cccd-4dcb-8c0f-0bcbd759bf7e",
@@ -58,7 +58,7 @@
         },
         {
           "timestampMethod": "receiveTime",
-          "value": "/jackal/cmd_vel.angular.z",
+          "value": "/scout_v2/cmd_vel.angular.z",
           "enabled": true,
           "color": "#f5774d",
           "id": "2059dc3f-c906-4de6-bc95-48f06e337eb7",
@@ -145,7 +145,7 @@
         "poseEstimateThetaDeviation": 0.26179939
       },
       "imageMode": {
-        "imageTopic": "/jackal/follow_cam/image_raw/compressed",
+        "imageTopic": "/scout_v2/follow_cam/image_raw/compressed",
         "rotation": 0
       },
       "synchronize": false,
@@ -197,7 +197,7 @@
         "poseEstimateThetaDeviation": 0.26179939
       },
       "imageMode": {
-        "imageTopic": "/jackal/camera/image_raw/compressed",
+        "imageTopic": "/scout_v2/camera/image_raw/compressed",
         "rotation": 0,
         "rectifyImage": false,
         "synchronize": false,
@@ -212,7 +212,7 @@
             "pixelAlphaMode": "none"
           }
         ],
-        "calibrationTopic": "/jackal/camera/camera_info"
+        "calibrationTopic": "/scout_v2/camera/camera_info"
       },
       "synchronize": false,
       "foxglovePanelTitle": "Onboard camera + traversability"
@@ -279,10 +279,10 @@
         }
       },
       "topics": {
-        "/jackal/robot_description": {
+        "/scout_v2/robot_description": {
           "visible": true
         },
-        "/jackal/lidar/points": {
+        "/scout_v2/lidar/points": {
           "visible": true,
           "colorField": "z",
           "colorMode": "colormap",
